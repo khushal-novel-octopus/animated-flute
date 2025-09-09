@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Montserrat:wght@700&display=swap');
+
+body {
+    font-family: 'Lora', serif;
+    line-height: 1.6;
+    color: #e0e0e0;
+    background-color: #121212;
+    margin: 0;
+    padding: 0;
+}
+
+header, main, footer {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    padding-bottom: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 10px 0;
+    margin: 0;
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #BB86FC; 
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+nav a:hover {
+    background-color: #333333; 
+}
+
+h1, h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #ffffff;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.8em;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+hr {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+    font-size: 0.9em;
+    color: #a0a0a0;
+}
+
+article {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    margin: 40px 0;
+    overflow: hidden;
+}
+
+article h3 {
+    margin-top: 0;
+    font-size: 1.8em;
+}
+
+article img {
+    display: block;
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border-radius: 8px;
+}
+
+article blockquote {
+    border-left: 4px solid #BB86FC; 
+    margin: 25px 0;
+    padding: 10px 20px;
+    font-style: italic;
+    color: #c0c0c0;
+    background-color: #2c2c2c;
+}
+
+article details {
+    margin-top: 20px;
+    background-color: #2c2c2c;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+article summary {
+    font-weight: bold;
+    color: #e0e0e0;
+    cursor: pointer;
+    padding: 5px;
+}
+
+article strong {
+    display: inline-block;
+    background-color: #e74c3c;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-size: 0.9em;
+}
